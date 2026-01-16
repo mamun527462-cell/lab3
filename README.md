@@ -2,7 +2,7 @@ Routine Management System
 
 A Routine Management System built with Laravel 10 that allows teachers to manage and maintain their own class routines efficiently. The system focuses on simplicity, role-based access (teachers only), and easy routine management.
 
-📌 Project Overview
+ Project Overview
 
 The Routine Management System is designed to help teachers:
 
@@ -14,7 +14,7 @@ Maintain routines securely with teacher-only access
 
 Each teacher can only manage their own classes, ensuring data privacy and clarity.
 
-🛠️ Tech Stack
+ Tech Stack
 
 Backend Framework: Laravel 10 (PHP)
 
@@ -24,7 +24,7 @@ Frontend: Blade Templates (HTML, CSS, Bootstrap)
 
 Authentication: Laravel Auth (Teacher-based access)
 
-✨ Features
+ Features
 
 Teacher authentication (login/logout)
 
@@ -36,7 +36,7 @@ Clean and simple user interface
 
 Secure access (teachers can manage only their own classes)
 
-⚙️ System Requirements
+ System Requirements
 
 Before running the project, make sure you have the following installed:
 
@@ -52,7 +52,7 @@ Node.js & NPM (optional, for frontend assets)
 
 XAMPP / WAMP / Laragon (for local server)
 
-🚀 How to Run This Project
+ How to Run This Project
 
 Follow the steps below to set up and run the project locally:
 git clone https://github.com/mamun527462-cell/lab3/tree/main
@@ -65,7 +65,7 @@ DB_PASSWORD=
 php artisan key:generate
 
 
-7️⃣ Run Migrations
+ Run Migrations
 php artisan migrate
  8.Start the Development Server\
  php artisan serve
