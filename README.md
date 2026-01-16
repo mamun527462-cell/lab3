@@ -1,61 +1,107 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+Routine Management System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A Routine Management System built with Laravel 10 that allows teachers to manage and maintain their own class routines efficiently. The system focuses on simplicity, role-based access (teachers only), and easy routine management.
 
-## About Laravel
+📌 Project Overview
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+The Routine Management System is designed to help teachers:
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Create and manage class routines
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+View and update their own class schedules
 
-## Learning Laravel
+Maintain routines securely with teacher-only access
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+Each teacher can only manage their own classes, ensuring data privacy and clarity.
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+🛠️ Tech Stack
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Backend Framework: Laravel 10 (PHP)
 
-## Laravel Sponsors
+Database: MySQL (or any Laravel-supported database)
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+Frontend: Blade Templates (HTML, CSS, Bootstrap)
 
-### Premium Partners
+Authentication: Laravel Auth (Teacher-based access)
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+✨ Features
 
-## Contributing
+Teacher authentication (login/logout)
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Teacher-specific class routine management
 
-## Code of Conduct
+Create, update, and delete routines
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Clean and simple user interface
 
-## Security Vulnerabilities
+Secure access (teachers can manage only their own classes)
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+⚙️ System Requirements
 
-## License
+Before running the project, make sure you have the following installed:
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+PHP >= 8.1
+
+Composer
+
+Laravel 10
+
+MySQL
+
+Node.js & NPM (optional, for frontend assets)
+
+XAMPP / WAMP / Laragon (for local server)
+
+🚀 How to Run This Project
+
+Follow the steps below to set up and run the project locally:
+git clone https://github.com/mamun527462-cell/lab3/tree/main
+cd Routine-Management-System
+composer install
+cp .env.example .env
+DB_DATABASE=routine_management
+DB_USERNAME=root
+DB_PASSWORD=
+php artisan key:generate
+
+
+7️⃣ Run Migrations
+php artisan migrate
+ 8.Start the Development Server\
+ php artisan serve
+
+
+ 
+
+php artisan serve
+
+Open your browser and visit:
+http://127.0.0.1:8000
+
+
+User Roles
+Teacher
+
+Can log in
+
+Can create, update, and manage their own class routines
+
+Cannot access other teachers' routines
+
+ Project Structure (Basic)
+ Routine Management System/
+├── app/
+├── database/
+├── resources/
+│   └── views/
+├── routes/
+├── public/
+├── .env
+├── composer.json
+└── README.md
+
+Testing
+
+To run tests (if available):
+
+php artisan test
